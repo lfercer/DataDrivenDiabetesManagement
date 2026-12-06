@@ -54,7 +54,7 @@ Computes, for the identifiable meals, insulin sensitivity SI, the normalised rat
 **`2_cluster_analysis.R`**
 Inputs : daily CGM glucose outcomes, daily insulin and carbohydrate outcomes, daily Garmin metrics (steps, sleep score, resting heart rate, HRV) and the menstrual cycle phase coding. For each participant and cycle, the daily values are averaged over EF and ML days and the change ML − EF is computed.
 
-- Participants are clustered on the four z-standardised activity outcomes with k-means (`set.seed(123)`, 50 starts, k = 2–4, k chosen by average silhouette width).
+- Participants are clustered on the four z-standardised activity outcomes with k-means.
 - Changes in time in range (TIR, 3.9–10.0 mmol/L), time below range (TBR, < 3.9 mmol/L) and time above range (TAR, > 10.0 mmol/L) are then compared between clusters with Kruskal-Wallis tests (Holm-adjusted).
 
 Output: `cluster_summary_EF_ML.png`, `cluster_glucose_change_EF_ML.png`, `cluster_glucose_tests.png`.
