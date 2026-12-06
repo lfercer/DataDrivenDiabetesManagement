@@ -19,7 +19,7 @@ The analysis has two parts that share the same study data:
 - **AIM 1** (insulin sensitivity): scripts `11` → `17`, a chain of R and MATLAB scripts.
 - **AIM 2** (lifestyle clusters): script `2_cluster_analysis.R`, in R.
 
-```
+
 ## How to run
 
 Run the scripts in numerical order. Each one reads the output of the previous one.
@@ -30,7 +30,7 @@ Run the scripts in numerical order. Each one reads the output of the previous on
 Builds one session per standardised meal test for each participant. It reads the baseline data (weight, age), the meal-test assessments, the CGM sensor type and the CGM, SMBG, basal rate and bolus data from the AID system. 
 
 
-**2. `12_convert_JSON_to_mat.m`** and **`13_convert_subject_session.m`** `[check]`
+**2. `12_convert_JSON_to_mat.m`** and **`13_convert_subject_session.m`** 
 Convert the JSON files into the `.mat` structure used by the MATLAB scripts (one file per participant, containing `ID`, `Demographics`, `Meal`, `CGM`, `SMBG`, `Pump`). Output: `Data/*.mat` (this folder must contain only data files).
 
 **3. `14_Meal_detection.m`** (uses `data_extraction_fun.m` and `Calibrations.mat`)
@@ -59,4 +59,4 @@ Inputs : daily CGM glucose outcomes, daily insulin and carbohydrate outcomes, da
 
 Output: `cluster_summary_EF_ML.png`, `cluster_glucose_change_EF_ML.png`, `cluster_glucose_tests.png`.
 
-```
+
