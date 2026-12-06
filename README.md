@@ -26,7 +26,7 @@ Run the scripts in numerical order. Each one reads the output of the previous on
 
 ### AIM 1: insulin sensitivity
 
-**1. `11_preprocess_meal_assessment_p....R`**
+**1. `11_preprocess_meal_assessment_pre_MATLAB.R`**
 Builds one session per standardised meal test for each participant. It reads the baseline data (weight, age), the meal-test assessments, the CGM sensor type and the CGM, SMBG, basal rate and bolus data from the AID system. 
 
 
@@ -43,10 +43,10 @@ After meal detection, the Minimally-Invasive Oral Minimal Model (MI-OMM) is run 
 **5. `15_plot_parameters.m`**
 Run from the `Model_identification` folder. Loads all `results/res_b_*.mat` files and summarises the 12 parameters and their CVs per participant and per phase. A meal is considered identifiable if all parameters have CV < 100% (`cv_thr`). Output in `figures/`: `parameters_all_meals.csv`, `parameter_identifiability.csv`, `parameters_per_participant.png`, `parameters_boxplot_phase.png`, `parameters_CV.png`.
 
-**6. `16_plot_weighted_residuals_identifiable.m`** `[check]`
+**6. `16_plot_weighted_residuals_identifiables.m`** 
 Model assessment: mean ± SD of the weighted residuals over time in the identifiable meals.
 
-**7. `17_metabolic_outcomes_analysis.m`** `[check]`
+**7. `17_metabolic_outcomes_analysis.m`** 
 Computes, for the identifiable meals, insulin sensitivity SI, the normalised rate of glucose appearance NRa(t), gastric retention GR(t), the time to 50% gastric retention (TGR50%) and the area under NRa over 2 h (AURa,2h). It then compares early follicular (EF), periovulatory (PO) and mid-luteal (ML) phases with linear mixed-effects models.
 
 ### AIM 2: lifestyle clusters
